@@ -1,0 +1,16 @@
+
+Brief Summary
+-------------
+
+1. Loaded the CSV dataset into a Pandas DataFrame.
+2. Explored dataset using head(), tail(), shape, columns, and data types.
+3. Identified and handled missing values using mean and mode.
+4. Performed filtering and column selection operations.
+5. Removed duplicate records.
+6. Created total_amount using product_id * rating
+7. Saved cleaned dataset as a new CSV file.
+
+Original Dataset Shape: (1000, 24)
+Final Dataset Shape: (1000, 25)
+Duplicate Rows Removed: 0
+Missing Values Before Cleaning: 2639
